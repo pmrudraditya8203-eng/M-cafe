@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Café — Fine Coffee & Cuisine</title>
+  <meta name="description" content="A premium cafe experience with handcrafted coffee, artisan pastries, and seasonal cuisine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Maison<span>Café</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======= OFF-CANVAS MENU ======= -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <aside class="side-menu" id="sideMenu" aria-label="Navigation menu">
+    <button class="menu-close" id="menuClose" aria-label="Close menu">&times;</button>
+    <div class="menu-brand">Maison<span>Café</span></div>
+    <nav class="menu-links">
+      <a href="#hero" class="menu-link">Home</a>
+      <a href="#about" class="menu-link">About</a>
+      <a href="#bestsellers" class="menu-link">Bestsellers</a>
+      <a href="#gallery" class="menu-link">Gallery</a>
+      <a href="#reviews" class="menu-link">Reviews</a>
+      <a href="#faq" class="menu-link">FAQ</a>
+      <a href="#contact" class="menu-link">Contact</a>
+      <a href="#" class="menu-link menu-link--highlight" id="openFullMenu">Full Menu</a>
+    </nav>
+    <div class="menu-footer">
+      <p>123 Heritage Lane, Colaba<br />Mumbai 400 001</p>
+      <p>+91 98765 43210</p>
+    </div>
+  </aside>
+
+  <!-- ======= FULL MENU MODAL ======= -->
+  <div class="fullmenu-overlay" id="fullMenuOverlay">
+    <div class="fullmenu-panel" id="fullMenuPanel">
+      <button class="fullmenu-close" id="fullMenuClose" aria-label="Close full menu">&times;</button>
+      <h2 class="fullmenu-title">Our Menu</h2>
+      <div class="fullmenu-body">
+        <div class="fullmenu-category">
+          <h3>☕ Drinks</h3>
+          <ul>
+            <li><span>Espresso</span><span>₹80</span></li>
+            <li><span>Cappuccino</span><span>₹120</span></li>
+            <li><span>Latte</span><span>₹130</span></li>
+            <li><span>Cold Brew</span><span>₹150</span></li>
+            <li><span>Matcha Latte</span><span>₹160</span></li>
+            <li><span>Masala Chai</span><span>₹90</span></li>
+            <li><span>Fresh Lime Soda</span><span>₹100</span></li>
+            <li><span>Mango Lassi</span><span>₹140</span></li>
+          </ul>
+        </div>
+        <div class="fullmenu-category">
+          <h3>🥪 Snacks</h3>
+          <ul>
+            <li><span>Croissant</span><span>₹110</span></li>
+            <li><span>Avocado Toast</span><span>₹200</span></li>
+            <li><span>Classic Burger</span><span>₹180</span></li>
+            <li><span>Veggie Wrap</span><span>₹160</span></li>
+            <li><span>Bruschetta</span><span>₹140</span></li>
+            <li><span>French Fries</span><span>₹120</span></li>
+            <li><span>Cheese Sandwich</span><span>₹130</span></li>
+            <li><span>Nachos & Dip</span><span>₹170</span></li>
+          </ul>
+        </div>
+        <div class="fullmenu-category">
+          <h3>🍰 Desserts</h3>
+          <ul>
+            <li><span>Tiramisu</span><span>₹190</span></li>
+            <li><span>Chocolate Lava Cake</span><span>₹210</span></li>
+            <li><span>Cheesecake</span><span>₹180</span></li>
+            <li><span>Crème Brûlée</span><span>₹200</span></li>
+            <li><span>Fruit Tart</span><span>₹160</span></li>
+            <li><span>Brownie Sundae</span><span>₹170</span></li>
+            <li><span>Macarons (3 pcs)</span><span>₹150</span></li>
+            <li><span>Waffles</span><span>₹180</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= HERO SLIDER ======= -->
+  <section class="hero" id="hero">
+    <div class="slider" id="slider">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2015 · Mumbai</p>
+      <h1 class="hero-title">Maison Café</h1>
+      <p class="hero-tagline">Where every cup tells a story</p>
+      <a href="#bestsellers" class="btn btn--gold">Explore Bestsellers</a>
+    </div>
+    <div class="slider-dots" id="sliderDots"></div>
+    <button class="slider-arrow slider-arrow--prev" id="prevBtn" aria-label="Previous slide">&#8592;</button>
+    <button class="slider-arrow slider-arrow--next" id="nextBtn" aria-label="Next slide">&#8594;</button>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img fade-in">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=800&q=80" alt="Maison Café interior with warm lighting" loading="lazy" />
+        </div>
+        <div class="about-text fade-in">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">Crafted with <em>Passion</em></h2>
+          <p>Maison Café was born from a simple belief — that a great cup of coffee and thoughtful food can transform an ordinary morning into something worth remembering. Nestled in the heart of Colaba, we source our beans directly from small farms across Coorg, Chikmagalur, and Wayanad.</p>
+          <p>Every recipe on our menu is tested by our in-house chef team, refined through the seasons, and presented with care. We're not just a café — we're a ritual.</p>
+          <div class="about-stats">
+            <div class="stat"><strong>9+</strong><span>Years Open</span></div>
+            <div class="stat"><strong>40+</strong><span>Menu Items</span></div>
+            <div class="stat"><strong>4.8★</strong><span>Rating</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= BESTSELLERS ======= -->
+  <section class="section section--cream" id="bestsellers">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Fan Favourites</p>
+        <h2 class="section-title">Our Bestsellers</h2>
+      </div>
+      <div class="products-grid">
+        <div class="product-card fade-in">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1572286258217-40f8e2da5e1e?w=400&q=80" alt="Signature Cappuccino" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h4>Signature Cappuccino</h4>
+            <span class="product-price">₹120</span>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=80" alt="Cold Brew" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h4>Cold Brew</h4>
+            <span class="product-price">₹150</span>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80" alt="Avocado Toast" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h4>Avocado Toast</h4>
+            <span class="product-price">₹200</span>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80" alt="Classic Burger" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h4>Classic Burger</h4>
+            <span class="product-price">₹180</span>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80" alt="Chocolate Lava Cake" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h4>Lava Cake</h4>
+            <span class="product-price">₹210</span>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&q=80" alt="Tiramisu" loading="lazy" />
+          </div>
+          <div class="product-info">
+            <h4>Tiramisu</h4>
+            <span class="product-price">₹190</span>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta fade-in">
+        <button class="btn btn--outline" id="openFullMenuBtn">View Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= GALLERY ======= -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Moments</p>
+        <h2 class="section-title">Our Gallery</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=500&q=75" alt="Cafe interior" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=500&q=75" alt="Coffee art" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?w=500&q=75" alt="Pastry display" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=500&q=75" alt="Cafe ambiance" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=500&q=75" alt="Coffee brewing" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=500&q=75" alt="Desserts" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?w=500&q=75" alt="Outdoor seating" loading="lazy" /></div>
+        <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=500&q=75" alt="Barista at work" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= REVIEWS ======= -->
+  <section class="section section--cream" id="reviews">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">What People Say</p>
+        <h2 class="section-title">Reviews</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade-in">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Hands down the best cappuccino in Mumbai. The atmosphere is warm and the staff actually care. I've been coming here every Saturday for two years."</p>
+          <div class="review-author"><strong>Priya Mehta</strong><span>Verified Guest</span></div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The avocado toast and cold brew combo is unbeatable. Clean, elegant space — feels like a European café tucked into the city."</p>
+          <div class="review-author"><strong>Arjun Sharma</strong><span>Google Review</span></div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">"Maison Café strikes the perfect balance between cozy and refined. The tiramisu is restaurant quality at café prices. Will be back."</p>
+          <div class="review-author"><strong>Kavya Iyer</strong><span>Verified Guest</span></div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Such a hidden gem. Quiet corners, great WiFi, excellent matcha latte. My new remote work spot. The chocolate lava cake is out of this world."</p>
+          <div class="review-author"><strong>Rohan Patel</strong><span>Zomato Review</span></div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I brought my parents here and even they were impressed — and they never leave home. The croissant and chai is a pairing I didn't know I needed."</p>
+          <div class="review-author"><strong>Simran Bose</strong><span>Verified Guest</span></div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">"Excellent coffee, gorgeous interiors, and staff who greet you by name after a couple visits. Maison feels like a second home in the best way."</p>
+          <div class="review-author"><strong>Dev Anand</strong><span>Google Review</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="section" id="faq">
+    <div class="container container--narrow">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Got Questions?</p>
+        <h2 class="section-title">FAQs</h2>
+      </div>
+      <div class="accordion fade-in">
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">What are your opening hours?<span class="accordion-icon">+</span></button>
+          <div class="accordion-body"><p>We're open Monday to Friday, 8 AM – 10 PM, and Saturday to Sunday, 9 AM – 11 PM. We're closed on national holidays.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">Do you take table reservations?<span class="accordion-icon">+</span></button>
+          <div class="accordion-body"><p>Yes! Reservations are available for groups of 4 or more. Please call us or WhatsApp at +91 98765 43210 at least 2 hours in advance.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">Do you offer vegan or gluten-free options?<span class="accordion-icon">+</span></button>
+          <div class="accordion-body"><p>Absolutely. We have a dedicated vegan section in our menu and several gluten-free choices. Please inform the staff about any allergies before ordering.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">Is there parking available?<span class="accordion-icon">+</span></button>
+          <div class="accordion-body"><p>Street parking is available on Heritage Lane. We also validate parking at the Regal Circle lot — just bring your ticket to the counter.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">Do you offer home delivery?<span class="accordion-icon">+</span></button>
+          <div class="accordion-body"><p>Yes, we deliver via Swiggy and Zomato within a 5 km radius. You can also order directly through WhatsApp for bulk or custom orders.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">Can we book Maison for private events?<span class="accordion-icon">+</span></button>
+          <div class="accordion-body"><p>We love hosting private events! The café can be fully booked for evenings after 9 PM for up to 50 guests. Contact us via email or WhatsApp to discuss details.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section class="section section--dark" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow" style="color:var(--gold)">Find Us</p>
+        <h2 class="section-title" style="color:#fff">Visit Maison</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <div class="contact-detail">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>123 Heritage Lane, Colaba<br />Mumbai, Maharashtra 400 001</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">⏰</div>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon–Fri: 8 AM – 10 PM<br />Sat–Sun: 9 AM – 11 PM</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@maisoncafe.in</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map fade-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.3!2d72.8311!3d18.9220!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1c1c72de293%3A0x46a43a6b3b1ab4a0!2sColaba%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1699000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Maison Café Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">Maison<span>Café</span></div>
+        <p class="footer-copy">&copy; 2025 Maison Café. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======= CHATBOT ======= -->
+  <div class="chatbot-wrapper">
+    <div class="chatbot-window" id="chatWindow" aria-hidden="true">
+      <div class="chatbot-header">
+        <div class="chatbot-avatar">☕</div>
+        <div>
+          <strong>Cafe Assistant</strong>
+          <small>Usually replies instantly</small>
+        </div>
+        <button class="chatbot-close" id="chatClose" aria-label="Close chat">&times;</button>
+      </div>
+      <div class="chatbot-messages" id="chatMessages">
+        <div class="chat-msg chat-msg--bot">
+          <span>Hi there! 👋 I'm your Maison Café assistant. Ask me about our menu, prices, or anything else!</span>
+        </div>
+      </div>
+      <div class="chatbot-input-area">
+        <input type="text" id="chatInput" placeholder="Ask me something…" autocomplete="off" />
+        <button id="chatSend" aria-label="Send message">&#8250;</button>
+      </div>
+    </div>
+    <button class="chatbot-toggle" id="chatToggle" aria-label="Open chat">
+      <span class="chat-icon">💬</span>
+      <span class="chat-close-icon" style="display:none">✕</span>
+    </button>
+  </div>
+
+  <!-- ======= WHATSAPP BUTTON ======= -->
+  <a
+    href="https://wa.me/919876543210?text=Hi%20Maison%20Café%2C%20I%27d%20like%20to%20make%20a%20reservation."
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
